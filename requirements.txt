@@ -1,0 +1,9 @@
+pyaudiowpatch
+openai
+numpy
+python-dotenv
+google-cloud-speech
+google-auth
+google-auth-oauthlib
+grpcio
+pyinstaller
